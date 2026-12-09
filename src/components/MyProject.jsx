@@ -3,17 +3,17 @@ import { useGsapScroll } from "../hooks/useGsapScroll";
 import "../styles/MyProject.css";
 
 const projects = [
-  {
+   {
     year: "2026",
-    title: "Passport Photo Maker",
+    title: "Clario - Analytics Dashboard",
     description:
-      "Passport Photo Maker is a web tool that helps users create passport-size photos instantly. It automatically resizes images to meet standard photo requirements and allows quick download of the formatted photo.",
-    image: "project wallpaper/paasportly.png",
-    imageAlt: "Passport Photo Maker web app",
+      "A premium, dynamic analytics dashboard for retail management featuring a custom Apple-style Bento layout, synced data visualization, and mobile-first responsiveness.",
+    image: "project wallpaper/clario.png", 
+    imageAlt: "Clario Analytics Dashboard",
     category: "Professional",
-    technologies: ["JavaScript", "CSS", "HTML"],
-    github: "https://github.com/Adi161121/passport-photo-maker",
-    demo: "https://passport-photo-maker-7tc2.onrender.com/",
+    technologies: ["React", "TypeScript", "Vite", "Recharts", "Framer Motion"],
+    github: "https://github.com/Adi161121/clario",
+    demo: "https://clario-orpin.vercel.app/",
   },
   {
     year: "2025",
