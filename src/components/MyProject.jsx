@@ -15,17 +15,17 @@ const projects = [
     github: "https://github.com/Adi161121/clario",
     demo: "https://clario-orpin.vercel.app/",
   },
-  {
-    year: "2025",
-    title: "Crunchyroll Clone",
+    {
+    year: "2026",
+    title: "Cadence - Booking Platform",
     description:
-      "A Crunchyroll-style frontend clone that recreates the layout and user interface of an anime streaming platform. Built to practice responsive design, navigation menus, and interactive UI components.",
-    image: "project wallpaper/crucnyroll-clone.png",
-    imageAlt: "Crunchyroll-inspired anime streaming interface",
-    category: "Personal",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/Adi161121/crunchyroll-clone",
-    demo: "https://crunchyrollclonee.netlify.app/",
+      "A premium, Apple-style booking platform for salons and clinics. Features a cinematic landing page with glassmorphism UI, dark mode support, and a Cal.com-inspired functional dashboard.",
+    image: "project wallpaper/cadence.png",
+    imageAlt: "Cadence Booking Platform Landing Page",
+    category: "Professional",
+    technologies: ["React", "TypeScript", "Vite", "Framer Motion", "React Router"],
+    github: "https://github.com/Adi161121/cadence", 
+    demo: "https://cadence-eight-jade-36.vercel.app", 
   },
   {
     year: "2025",
